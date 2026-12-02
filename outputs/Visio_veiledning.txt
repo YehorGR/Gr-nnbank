@@ -1,0 +1,9 @@
+Slik bruker du diagrammet i Microsoft Visio
+
+1. Åpne Visio og velg Blank tegningsflate.
+2. Velg Sett inn > Bilder > Denne enheten.
+3. Velg filen GronnBank_Helpdesk_arkitektur.svg fra samme outputs-mappe.
+4. Dra i hjørnehåndtakene for å tilpasse størrelsen. Hold Shift hvis du vil beholde formatet.
+5. Legg eventuelt til tittelen «GrønnBank Helpdesk – systemarkitektur» i Visio, og lagre som .vsdx.
+
+Diagrammet er allerede ferdig strukturert og kan brukes direkte i dokumentasjonen. SVG beholder skarpe linjer ved utskrift og når størrelsen endres.

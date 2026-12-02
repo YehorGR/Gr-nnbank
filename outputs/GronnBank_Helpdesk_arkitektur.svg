@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980" role="img" aria-labelledby="title desc">
+  <title id="title">GrønnBank Helpdesk – systemarkitektur</title>
+  <desc id="desc">Utviklingslaptop med React, Express API og SQLite. Lab PC og Ubuntu VM GB-SRV01 er markert som separat, planlagt miljø.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f5f7f4}.title{font:700 35px Arial,sans-serif;fill:#20372b}.sub{font:400 17px Arial,sans-serif;fill:#617068}.lane{fill:#fff;stroke:#dce5dc;stroke-width:2}.lanehead{font:700 18px Arial,sans-serif;fill:#315140}.note{font:400 14px Arial,sans-serif;fill:#6b7b71}.box{fill:#fff;stroke:#cfdcd1;stroke-width:2}.green{fill:#eaf5ed;stroke:#3f9b62}.blue{fill:#ecf4fb;stroke:#4b88c6}.amber{fill:#fdf6e8;stroke:#c79838}.planned{fill:#f7f8f7;stroke:#aebbb1;stroke-dasharray:8 7}.boxhead{font:700 19px Arial,sans-serif;fill:#243b2d}.body{font:400 14px Arial,sans-serif;fill:#53645a}.small{font:400 12px Arial,sans-serif;fill:#6d7b72}.tag{font:700 12px Arial,sans-serif;fill:#257849}.plannedtag{font:700 12px Arial,sans-serif;fill:#758178}.line{fill:none;stroke:#338457;stroke-width:3}.dash{fill:none;stroke:#8b9890;stroke-width:3;stroke-dasharray:9 7}.label{font:700 13px Arial,sans-serif;fill:#32734f}.legend{font:400 13px Arial,sans-serif;fill:#53645a}
+    </style>
+    <marker id="arrowGreen" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L10,3 L0,6Z" fill="#338457"/></marker>
+    <marker id="arrowGray" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L10,3 L0,6Z" fill="#8b9890"/></marker>
+  </defs>
+  <rect class="bg" width="1600" height="980"/>
+  <text x="70" y="70" class="title">GrønnBank Helpdesk – systemarkitektur</text>
+  <text x="70" y="101" class="sub">React + Node.js/Express + SQLite • brukerstøtte med innlogging</text>
+  <rect x="60" y="145" width="1480" height="510" rx="18" class="lane"/>
+  <text x="92" y="188" class="lanehead">UTVIKLINGSLAPTOP – LOKALT MILJØ</text>
+  <text x="92" y="216" class="note">Dette er miljøet der prosjektet bygges og kjøres nå.</text>
+
+  <rect x="105" y="275" width="270" height="185" rx="13" class="box green"/>
+  <text x="132" y="315" class="tag">BRUKERFLATE</text>
+  <text x="132" y="350" class="boxhead">Nettleser</text>
+  <text x="132" y="381" class="body">Ansatt eller IT-konsulent</text>
+  <text x="132" y="408" class="body">logger inn og følger saker</text>
+  <text x="132" y="437" class="small">http://localhost:5173</text>
+
+  <rect x="505" y="250" width="325" height="240" rx="13" class="box blue"/>
+  <text x="532" y="290" class="tag">FRONTEND</text>
+  <text x="532" y="325" class="boxhead">React + Vite</text>
+  <text x="532" y="356" class="body">Innlogging og saksoversikt</text>
+  <text x="532" y="383" class="body">Søk, saksdetaljer og skjema</text>
+  <text x="532" y="410" class="body">Visning tilpasset brukerrollen</text>
+  <text x="532" y="447" class="small">client/  •  localhost:5173</text>
+
+  <rect x="960" y="250" width="325" height="240" rx="13" class="box green"/>
+  <text x="987" y="290" class="tag">BACKEND / API</text>
+  <text x="987" y="325" class="boxhead">Node.js + Express</text>
+  <text x="987" y="356" class="body">REST API for innlogging og saker</text>
+  <text x="987" y="383" class="body">Validerer JWT, rolle og eierskap</text>
+  <text x="987" y="410" class="body">Leverer React-bygget i drift</text>
+  <text x="987" y="447" class="small">server/  •  localhost:4000</text>
+
+  <rect x="1325" y="275" width="165" height="185" rx="13" class="box amber"/>
+  <text x="1350" y="315" class="tag">DATABASE</text>
+  <text x="1350" y="350" class="boxhead">SQLite</text>
+  <text x="1350" y="381" class="body">Saker og brukere</text>
+  <text x="1350" y="408" class="body">Sesjoner</text>
+  <text x="1350" y="437" class="small">helpdesk.sqlite</text>
+
+  <path d="M375 367 H505" class="line" marker-end="url(#arrowGreen)"/>
+  <text x="393" y="344" class="label">HTTP</text>
+  <path d="M830 367 H960" class="line" marker-end="url(#arrowGreen)"/>
+  <text x="844" y="344" class="label">REST / JSON</text>
+  <path d="M1285 367 H1325" class="line" marker-end="url(#arrowGreen)"/>
+  <text x="1275" y="344" class="label">SQL</text>
+  <rect x="105" y="535" width="1385" height="77" rx="10" fill="#f7fbf7" stroke="#d6e6d8"/>
+  <text x="132" y="568" class="boxhead" style="font-size:15px">Regel for dataadgang</text>
+  <text x="132" y="592" class="body">Ansatte har tilgang til egne saker. IT-konsulenter kan behandle hele sakslisten. SQLite-filen nås bare av Express.</text>
+
+  <rect x="60" y="700" width="1480" height="190" rx="18" class="lane"/>
+  <text x="92" y="744" class="lanehead">SEPARAT LABMILJØ – IKKE KOBLET TIL NÅ</text>
+  <text x="92" y="771" class="note">Disse maskinene er ikke brukt i utviklingen og skal konfigureres som et eget senere steg.</text>
+  <rect x="225" y="800" width="330" height="62" rx="10" class="planned"/>
+  <text x="250" y="829" class="plannedtag">LAB PC</text><text x="250" y="850" class="body">Ingen VS Code eller prosjektinstallasjon</text>
+  <rect x="985" y="800" width="330" height="62" rx="10" class="planned"/>
+  <text x="1010" y="829" class="plannedtag">UBUNTU VM GB-SRV01</text><text x="1010" y="850" class="body">Planlagt senere driftsmiljø</text>
+  <path d="M555 831 H985" class="dash" marker-end="url(#arrowGray)"/>
+  <text x="674" y="818" class="small">senere installasjon / deploy</text>
+  <rect x="70" y="928" width="14" height="14" rx="3" fill="#eaf5ed" stroke="#3f9b62"/><text x="94" y="940" class="legend">Aktiv lokal utviklingsdel</text>
+  <rect x="320" y="928" width="14" height="14" rx="3" fill="#f7f8f7" stroke="#aebbb1" stroke-dasharray="4 3"/><text x="344" y="940" class="legend">Planlagt / ikke implementert</text>
+</svg>
